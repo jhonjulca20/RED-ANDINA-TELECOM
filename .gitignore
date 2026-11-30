@@ -1,0 +1,18 @@
+# Proteger credenciales
+.env
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Registros: permitir el log de auditoria solicitado
+*.log
+!logs/auditoria_noc.log
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos propios de GNS3
+.gns3_perms
