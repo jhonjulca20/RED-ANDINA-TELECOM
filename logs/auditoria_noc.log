@@ -1,0 +1,484 @@
+2026-11-30 21:52:28 | INFO | ==============================================
+2026-11-30 21:52:28 | INFO |  RED-ANDINA TELECOM - VIGILANTE NOC
+2026-11-30 21:52:28 | INFO | ==============================================
+2026-11-30 21:52:28 | INFO | 
+========== CICLO 1 DE 3 ==========
+2026-11-30 21:52:28 | INFO | 
+Conectando con RTR-CORE-HUARAZ (192.168.1.1)...
+2026-11-30 21:52:28 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:52:29 | INFO | Authentication (password) successful!
+2026-11-30 21:52:31 | INFO | 
+Conectando con RTR-SUC-CARAZ (192.168.1.2)...
+2026-11-30 21:52:31 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:52:31 | INFO | Authentication (password) successful!
+2026-11-30 21:52:33 | INFO | 
+Conectando con RTR-SUC-CARHUAZ (192.168.1.3)...
+2026-11-30 21:52:33 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:52:34 | INFO | Authentication (password) successful!
+2026-11-30 21:52:36 | INFO | 
+Conectando con RTR-SUC-YUNGAY (192.168.1.4)...
+2026-11-30 21:52:36 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:52:37 | INFO | Authentication (password) successful!
+2026-11-30 21:52:38 | INFO | 
+Conectando con RTR-SUC-CHIMBOTE (192.168.1.5)...
+2026-11-30 21:52:38 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:52:39 | INFO | Authentication (password) successful!
+2026-11-30 21:52:41 | INFO | 
+Comprobando vecinos OSPF del router central...
+2026-11-30 21:52:41 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:52:42 | INFO | Authentication (password) successful!
+2026-11-30 21:52:43 | INFO | Vecinos OSPF detectados: 4/4
+2026-11-30 21:52:43 | INFO | OK: Los cuatro vecinos OSPF estan detectados
+2026-11-30 21:52:43 | INFO | 
+Fin del ciclo 1
+2026-11-30 21:52:43 | INFO | Esperando 15 segundos para el siguiente ciclo...
+2026-11-30 21:52:58 | INFO | 
+========== CICLO 2 DE 3 ==========
+2026-11-30 21:52:58 | INFO | 
+Conectando con RTR-CORE-HUARAZ (192.168.1.1)...
+2026-11-30 21:52:58 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:52:59 | INFO | Authentication (password) successful!
+2026-11-30 21:53:01 | INFO | 
+Conectando con RTR-SUC-CARAZ (192.168.1.2)...
+2026-11-30 21:53:01 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:53:01 | INFO | Authentication (password) successful!
+2026-11-30 21:53:03 | INFO | 
+Conectando con RTR-SUC-CARHUAZ (192.168.1.3)...
+2026-11-30 21:53:03 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:53:04 | INFO | Authentication (password) successful!
+2026-11-30 21:53:06 | INFO | 
+Conectando con RTR-SUC-YUNGAY (192.168.1.4)...
+2026-11-30 21:53:06 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:53:06 | INFO | Authentication (password) successful!
+2026-11-30 21:53:08 | INFO | 
+Conectando con RTR-SUC-CHIMBOTE (192.168.1.5)...
+2026-11-30 21:53:08 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:53:09 | INFO | Authentication (password) successful!
+2026-11-30 21:53:11 | INFO | 
+Comprobando vecinos OSPF del router central...
+2026-11-30 21:53:11 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:53:11 | INFO | Authentication (password) successful!
+2026-11-30 21:53:13 | INFO | Vecinos OSPF detectados: 4/4
+2026-11-30 21:53:13 | INFO | OK: Los cuatro vecinos OSPF estan detectados
+2026-11-30 21:53:13 | INFO | 
+Fin del ciclo 2
+2026-11-30 21:53:13 | INFO | Esperando 15 segundos para el siguiente ciclo...
+2026-11-30 21:53:28 | INFO | 
+========== CICLO 3 DE 3 ==========
+2026-11-30 21:53:28 | INFO | 
+Conectando con RTR-CORE-HUARAZ (192.168.1.1)...
+2026-11-30 21:53:28 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:53:29 | INFO | Authentication (password) successful!
+2026-11-30 21:53:31 | INFO | 
+Conectando con RTR-SUC-CARAZ (192.168.1.2)...
+2026-11-30 21:53:31 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:53:31 | INFO | Authentication (password) successful!
+2026-11-30 21:53:33 | INFO | 
+Conectando con RTR-SUC-CARHUAZ (192.168.1.3)...
+2026-11-30 21:53:33 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:53:34 | INFO | Authentication (password) successful!
+2026-11-30 21:53:36 | INFO | 
+Conectando con RTR-SUC-YUNGAY (192.168.1.4)...
+2026-11-30 21:53:36 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:53:36 | INFO | Authentication (password) successful!
+2026-11-30 21:53:38 | INFO | 
+Conectando con RTR-SUC-CHIMBOTE (192.168.1.5)...
+2026-11-30 21:53:38 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:53:39 | INFO | Authentication (password) successful!
+2026-11-30 21:53:40 | INFO | 
+Comprobando vecinos OSPF del router central...
+2026-11-30 21:53:41 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:53:41 | INFO | Authentication (password) successful!
+2026-11-30 21:53:43 | INFO | Vecinos OSPF detectados: 4/4
+2026-11-30 21:53:43 | INFO | OK: Los cuatro vecinos OSPF estan detectados
+2026-11-30 21:53:43 | INFO | 
+Fin del ciclo 3
+2026-11-30 21:53:43 | INFO | 
+==============================================
+2026-11-30 21:53:43 | INFO |  MONITOREO FINALIZADO
+2026-11-30 21:53:43 | INFO | Registro de auditoria: /gns3volumes/workspace/logs/auditoria_noc.log
+2026-11-30 21:53:43 | INFO | ==============================================
+2026-11-30 21:57:59 | INFO | ==============================================
+2026-11-30 21:57:59 | INFO |  RED-ANDINA TELECOM - SISTEMA VIGILANTE NOC
+2026-11-30 21:57:59 | INFO | ==============================================
+2026-11-30 21:57:59 | INFO | 
+========== CICLO 1 DE 3 ==========
+2026-11-30 21:57:59 | INFO | 
+Conectando con RTR-CORE-HUARAZ (192.168.1.1)...
+2026-11-30 21:57:59 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:57:59 | INFO | Authentication (password) successful!
+2026-11-30 21:58:01 | INFO | OK: RTR-CORE-HUARAZ - FastEthernet0/1 UP/UP
+2026-11-30 21:58:01 | INFO | OK: RTR-CORE-HUARAZ - Loopback10 UP/UP
+2026-11-30 21:58:01 | INFO | OK: RTR-CORE-HUARAZ - Loopback20 UP/UP
+2026-11-30 21:58:01 | INFO | OK: RTR-CORE-HUARAZ - Loopback30 UP/UP
+2026-11-30 21:58:01 | INFO | 
+Conectando con RTR-SUC-CARAZ (192.168.1.2)...
+2026-11-30 21:58:01 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:58:02 | INFO | Authentication (password) successful!
+2026-11-30 21:58:04 | INFO | OK: RTR-SUC-CARAZ - FastEthernet0/1 UP/UP
+2026-11-30 21:58:04 | INFO | OK: RTR-SUC-CARAZ - Loopback10 UP/UP
+2026-11-30 21:58:04 | INFO | OK: RTR-SUC-CARAZ - Loopback20 UP/UP
+2026-11-30 21:58:04 | INFO | OK: RTR-SUC-CARAZ - Loopback30 UP/UP
+2026-11-30 21:58:04 | INFO | 
+Conectando con RTR-SUC-CARHUAZ (192.168.1.3)...
+2026-11-30 21:58:04 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:58:04 | INFO | Authentication (password) successful!
+2026-11-30 21:58:06 | INFO | OK: RTR-SUC-CARHUAZ - FastEthernet0/1 UP/UP
+2026-11-30 21:58:06 | INFO | OK: RTR-SUC-CARHUAZ - Loopback10 UP/UP
+2026-11-30 21:58:06 | INFO | OK: RTR-SUC-CARHUAZ - Loopback20 UP/UP
+2026-11-30 21:58:06 | INFO | OK: RTR-SUC-CARHUAZ - Loopback30 UP/UP
+2026-11-30 21:58:06 | INFO | 
+Conectando con RTR-SUC-YUNGAY (192.168.1.4)...
+2026-11-30 21:58:06 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:58:07 | INFO | Authentication (password) successful!
+2026-11-30 21:58:09 | INFO | OK: RTR-SUC-YUNGAY - FastEthernet0/1 UP/UP
+2026-11-30 21:58:09 | INFO | OK: RTR-SUC-YUNGAY - Loopback10 UP/UP
+2026-11-30 21:58:09 | INFO | OK: RTR-SUC-YUNGAY - Loopback20 UP/UP
+2026-11-30 21:58:09 | INFO | OK: RTR-SUC-YUNGAY - Loopback30 UP/UP
+2026-11-30 21:58:09 | INFO | 
+Conectando con RTR-SUC-CHIMBOTE (192.168.1.5)...
+2026-11-30 21:58:09 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:58:09 | INFO | Authentication (password) successful!
+2026-11-30 21:58:11 | INFO | OK: RTR-SUC-CHIMBOTE - FastEthernet0/1 UP/UP
+2026-11-30 21:58:11 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback10 UP/UP
+2026-11-30 21:58:11 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback20 UP/UP
+2026-11-30 21:58:11 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback30 UP/UP
+2026-11-30 21:58:11 | INFO | 
+Comprobando vecinos OSPF del router central...
+2026-11-30 21:58:11 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:58:12 | INFO | Authentication (password) successful!
+2026-11-30 21:58:14 | INFO | Vecinos OSPF activos detectados: 4/4
+2026-11-30 21:58:14 | INFO | OK: Los cuatro vecinos OSPF estan activos
+2026-11-30 21:58:14 | INFO | 
+Finalizado el ciclo 1
+2026-11-30 21:58:14 | INFO | Esperando 15 segundos para la siguiente ronda...
+2026-11-30 21:58:29 | INFO | 
+========== CICLO 2 DE 3 ==========
+2026-11-30 21:58:29 | INFO | 
+Conectando con RTR-CORE-HUARAZ (192.168.1.1)...
+2026-11-30 21:58:29 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:58:29 | INFO | Authentication (password) successful!
+2026-11-30 21:58:31 | INFO | OK: RTR-CORE-HUARAZ - FastEthernet0/1 UP/UP
+2026-11-30 21:58:31 | INFO | OK: RTR-CORE-HUARAZ - Loopback10 UP/UP
+2026-11-30 21:58:31 | INFO | OK: RTR-CORE-HUARAZ - Loopback20 UP/UP
+2026-11-30 21:58:31 | INFO | OK: RTR-CORE-HUARAZ - Loopback30 UP/UP
+2026-11-30 21:58:31 | INFO | 
+Conectando con RTR-SUC-CARAZ (192.168.1.2)...
+2026-11-30 21:58:31 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:58:32 | INFO | Authentication (password) successful!
+2026-11-30 21:58:34 | INFO | OK: RTR-SUC-CARAZ - FastEthernet0/1 UP/UP
+2026-11-30 21:58:34 | INFO | OK: RTR-SUC-CARAZ - Loopback10 UP/UP
+2026-11-30 21:58:34 | INFO | OK: RTR-SUC-CARAZ - Loopback20 UP/UP
+2026-11-30 21:58:34 | INFO | OK: RTR-SUC-CARAZ - Loopback30 UP/UP
+2026-11-30 21:58:34 | INFO | 
+Conectando con RTR-SUC-CARHUAZ (192.168.1.3)...
+2026-11-30 21:58:34 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:58:34 | INFO | Authentication (password) successful!
+2026-11-30 21:58:36 | INFO | OK: RTR-SUC-CARHUAZ - FastEthernet0/1 UP/UP
+2026-11-30 21:58:36 | INFO | OK: RTR-SUC-CARHUAZ - Loopback10 UP/UP
+2026-11-30 21:58:36 | INFO | OK: RTR-SUC-CARHUAZ - Loopback20 UP/UP
+2026-11-30 21:58:36 | INFO | OK: RTR-SUC-CARHUAZ - Loopback30 UP/UP
+2026-11-30 21:58:36 | INFO | 
+Conectando con RTR-SUC-YUNGAY (192.168.1.4)...
+2026-11-30 21:58:36 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:58:37 | INFO | Authentication (password) successful!
+2026-11-30 21:58:39 | INFO | OK: RTR-SUC-YUNGAY - FastEthernet0/1 UP/UP
+2026-11-30 21:58:39 | INFO | OK: RTR-SUC-YUNGAY - Loopback10 UP/UP
+2026-11-30 21:58:39 | INFO | OK: RTR-SUC-YUNGAY - Loopback20 UP/UP
+2026-11-30 21:58:39 | INFO | OK: RTR-SUC-YUNGAY - Loopback30 UP/UP
+2026-11-30 21:58:39 | INFO | 
+Conectando con RTR-SUC-CHIMBOTE (192.168.1.5)...
+2026-11-30 21:58:39 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:58:39 | INFO | Authentication (password) successful!
+2026-11-30 21:58:41 | INFO | OK: RTR-SUC-CHIMBOTE - FastEthernet0/1 UP/UP
+2026-11-30 21:58:41 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback10 UP/UP
+2026-11-30 21:58:41 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback20 UP/UP
+2026-11-30 21:58:41 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback30 UP/UP
+2026-11-30 21:58:41 | INFO | 
+Comprobando vecinos OSPF del router central...
+2026-11-30 21:58:41 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:58:42 | INFO | Authentication (password) successful!
+2026-11-30 21:58:43 | INFO | Vecinos OSPF activos detectados: 4/4
+2026-11-30 21:58:43 | INFO | OK: Los cuatro vecinos OSPF estan activos
+2026-11-30 21:58:44 | INFO | 
+Finalizado el ciclo 2
+2026-11-30 21:58:44 | INFO | Esperando 15 segundos para la siguiente ronda...
+2026-11-30 21:58:59 | INFO | 
+========== CICLO 3 DE 3 ==========
+2026-11-30 21:58:59 | INFO | 
+Conectando con RTR-CORE-HUARAZ (192.168.1.1)...
+2026-11-30 21:58:59 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:58:59 | INFO | Authentication (password) successful!
+2026-11-30 21:59:01 | INFO | OK: RTR-CORE-HUARAZ - FastEthernet0/1 UP/UP
+2026-11-30 21:59:01 | INFO | OK: RTR-CORE-HUARAZ - Loopback10 UP/UP
+2026-11-30 21:59:01 | INFO | OK: RTR-CORE-HUARAZ - Loopback20 UP/UP
+2026-11-30 21:59:01 | INFO | OK: RTR-CORE-HUARAZ - Loopback30 UP/UP
+2026-11-30 21:59:01 | INFO | 
+Conectando con RTR-SUC-CARAZ (192.168.1.2)...
+2026-11-30 21:59:01 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:59:02 | INFO | Authentication (password) successful!
+2026-11-30 21:59:04 | INFO | OK: RTR-SUC-CARAZ - FastEthernet0/1 UP/UP
+2026-11-30 21:59:04 | INFO | OK: RTR-SUC-CARAZ - Loopback10 UP/UP
+2026-11-30 21:59:04 | INFO | OK: RTR-SUC-CARAZ - Loopback20 UP/UP
+2026-11-30 21:59:04 | INFO | OK: RTR-SUC-CARAZ - Loopback30 UP/UP
+2026-11-30 21:59:04 | INFO | 
+Conectando con RTR-SUC-CARHUAZ (192.168.1.3)...
+2026-11-30 21:59:04 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:59:04 | INFO | Authentication (password) successful!
+2026-11-30 21:59:06 | INFO | OK: RTR-SUC-CARHUAZ - FastEthernet0/1 UP/UP
+2026-11-30 21:59:06 | INFO | OK: RTR-SUC-CARHUAZ - Loopback10 UP/UP
+2026-11-30 21:59:06 | INFO | OK: RTR-SUC-CARHUAZ - Loopback20 UP/UP
+2026-11-30 21:59:06 | INFO | OK: RTR-SUC-CARHUAZ - Loopback30 UP/UP
+2026-11-30 21:59:06 | INFO | 
+Conectando con RTR-SUC-YUNGAY (192.168.1.4)...
+2026-11-30 21:59:06 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:59:07 | INFO | Authentication (password) successful!
+2026-11-30 21:59:09 | INFO | OK: RTR-SUC-YUNGAY - FastEthernet0/1 UP/UP
+2026-11-30 21:59:09 | INFO | OK: RTR-SUC-YUNGAY - Loopback10 UP/UP
+2026-11-30 21:59:09 | INFO | OK: RTR-SUC-YUNGAY - Loopback20 UP/UP
+2026-11-30 21:59:09 | INFO | OK: RTR-SUC-YUNGAY - Loopback30 UP/UP
+2026-11-30 21:59:09 | INFO | 
+Conectando con RTR-SUC-CHIMBOTE (192.168.1.5)...
+2026-11-30 21:59:09 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:59:09 | INFO | Authentication (password) successful!
+2026-11-30 21:59:11 | INFO | OK: RTR-SUC-CHIMBOTE - FastEthernet0/1 UP/UP
+2026-11-30 21:59:11 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback10 UP/UP
+2026-11-30 21:59:11 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback20 UP/UP
+2026-11-30 21:59:11 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback30 UP/UP
+2026-11-30 21:59:11 | INFO | 
+Comprobando vecinos OSPF del router central...
+2026-11-30 21:59:11 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 21:59:12 | INFO | Authentication (password) successful!
+2026-11-30 21:59:13 | INFO | Vecinos OSPF activos detectados: 4/4
+2026-11-30 21:59:13 | INFO | OK: Los cuatro vecinos OSPF estan activos
+2026-11-30 21:59:14 | INFO | 
+Finalizado el ciclo 3
+2026-11-30 21:59:14 | INFO | 
+==============================================
+2026-11-30 21:59:14 | INFO |  MONITOREO FINALIZADO
+2026-11-30 21:59:14 | INFO | Bitacora: /gns3volumes/workspace/logs/auditoria_noc.log
+2026-11-30 21:59:14 | INFO | ==============================================
+2026-11-30 22:02:42 | INFO | ==============================================
+2026-11-30 22:02:42 | INFO |  RED-ANDINA TELECOM - SISTEMA VIGILANTE NOC
+2026-11-30 22:02:42 | INFO | ==============================================
+2026-11-30 22:02:42 | INFO | 
+========== CICLO 1 DE 3 ==========
+2026-11-30 22:02:42 | INFO | 
+Conectando con RTR-CORE-HUARAZ (192.168.1.1)...
+2026-11-30 22:02:42 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:02:42 | INFO | Authentication (password) successful!
+2026-11-30 22:02:44 | INFO | OK: RTR-CORE-HUARAZ - FastEthernet0/1 UP/UP
+2026-11-30 22:02:44 | INFO | OK: RTR-CORE-HUARAZ - Loopback10 UP/UP
+2026-11-30 22:02:44 | INFO | OK: RTR-CORE-HUARAZ - Loopback20 UP/UP
+2026-11-30 22:02:44 | INFO | OK: RTR-CORE-HUARAZ - Loopback30 UP/UP
+2026-11-30 22:02:44 | INFO | 
+Conectando con RTR-SUC-CARAZ (192.168.1.2)...
+2026-11-30 22:02:44 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:02:45 | INFO | Authentication (password) successful!
+2026-11-30 22:02:47 | INFO | OK: RTR-SUC-CARAZ - FastEthernet0/1 UP/UP
+2026-11-30 22:02:47 | INFO | OK: RTR-SUC-CARAZ - Loopback10 UP/UP
+2026-11-30 22:02:47 | WARNING | ALERTA: RTR-SUC-CARAZ - Loopback20 administratively down/down
+2026-11-30 22:02:47 | INFO | TRIGGER 1: intentando recuperar Loopback20 en RTR-SUC-CARAZ
+2026-11-30 22:02:50 | INFO | REPARACION EXITOSA: RTR-SUC-CARAZ - Loopback20 UP/UP
+2026-11-30 22:02:50 | INFO | OK: RTR-SUC-CARAZ - Loopback30 UP/UP
+2026-11-30 22:02:50 | INFO | 
+Conectando con RTR-SUC-CARHUAZ (192.168.1.3)...
+2026-11-30 22:02:50 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:02:51 | INFO | Authentication (password) successful!
+2026-11-30 22:02:53 | INFO | OK: RTR-SUC-CARHUAZ - FastEthernet0/1 UP/UP
+2026-11-30 22:02:53 | INFO | OK: RTR-SUC-CARHUAZ - Loopback10 UP/UP
+2026-11-30 22:02:53 | INFO | OK: RTR-SUC-CARHUAZ - Loopback20 UP/UP
+2026-11-30 22:02:53 | INFO | OK: RTR-SUC-CARHUAZ - Loopback30 UP/UP
+2026-11-30 22:02:53 | INFO | 
+Conectando con RTR-SUC-YUNGAY (192.168.1.4)...
+2026-11-30 22:02:53 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:02:53 | INFO | Authentication (password) successful!
+2026-11-30 22:02:55 | INFO | OK: RTR-SUC-YUNGAY - FastEthernet0/1 UP/UP
+2026-11-30 22:02:55 | INFO | OK: RTR-SUC-YUNGAY - Loopback10 UP/UP
+2026-11-30 22:02:55 | INFO | OK: RTR-SUC-YUNGAY - Loopback20 UP/UP
+2026-11-30 22:02:55 | INFO | OK: RTR-SUC-YUNGAY - Loopback30 UP/UP
+2026-11-30 22:02:55 | INFO | 
+Conectando con RTR-SUC-CHIMBOTE (192.168.1.5)...
+2026-11-30 22:02:55 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:02:56 | INFO | Authentication (password) successful!
+2026-11-30 22:02:58 | INFO | OK: RTR-SUC-CHIMBOTE - FastEthernet0/1 UP/UP
+2026-11-30 22:02:58 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback10 UP/UP
+2026-11-30 22:02:58 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback20 UP/UP
+2026-11-30 22:02:58 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback30 UP/UP
+2026-11-30 22:02:58 | INFO | 
+Comprobando vecinos OSPF del router central...
+2026-11-30 22:02:58 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:02:58 | INFO | Authentication (password) successful!
+2026-11-30 22:03:00 | INFO | Vecinos OSPF activos detectados: 4/4
+2026-11-30 22:03:00 | INFO | OK: Los cuatro vecinos OSPF estan activos
+2026-11-30 22:03:00 | INFO | 
+Finalizado el ciclo 1
+2026-11-30 22:03:00 | INFO | Esperando 15 segundos para la siguiente ronda...
+2026-11-30 22:03:15 | INFO | 
+========== CICLO 2 DE 3 ==========
+2026-11-30 22:03:15 | INFO | 
+Conectando con RTR-CORE-HUARAZ (192.168.1.1)...
+2026-11-30 22:03:15 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:03:16 | INFO | Authentication (password) successful!
+2026-11-30 22:03:18 | INFO | OK: RTR-CORE-HUARAZ - FastEthernet0/1 UP/UP
+2026-11-30 22:03:18 | INFO | OK: RTR-CORE-HUARAZ - Loopback10 UP/UP
+2026-11-30 22:03:18 | INFO | OK: RTR-CORE-HUARAZ - Loopback20 UP/UP
+2026-11-30 22:03:18 | INFO | OK: RTR-CORE-HUARAZ - Loopback30 UP/UP
+2026-11-30 22:03:18 | INFO | 
+Conectando con RTR-SUC-CARAZ (192.168.1.2)...
+2026-11-30 22:03:18 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:03:18 | INFO | Authentication (password) successful!
+2026-11-30 22:03:20 | INFO | OK: RTR-SUC-CARAZ - FastEthernet0/1 UP/UP
+2026-11-30 22:03:20 | INFO | OK: RTR-SUC-CARAZ - Loopback10 UP/UP
+2026-11-30 22:03:20 | INFO | OK: RTR-SUC-CARAZ - Loopback20 UP/UP
+2026-11-30 22:03:20 | INFO | OK: RTR-SUC-CARAZ - Loopback30 UP/UP
+2026-11-30 22:03:20 | INFO | 
+Conectando con RTR-SUC-CARHUAZ (192.168.1.3)...
+2026-11-30 22:03:20 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:03:21 | INFO | Authentication (password) successful!
+2026-11-30 22:03:23 | INFO | OK: RTR-SUC-CARHUAZ - FastEthernet0/1 UP/UP
+2026-11-30 22:03:23 | INFO | OK: RTR-SUC-CARHUAZ - Loopback10 UP/UP
+2026-11-30 22:03:23 | INFO | OK: RTR-SUC-CARHUAZ - Loopback20 UP/UP
+2026-11-30 22:03:23 | INFO | OK: RTR-SUC-CARHUAZ - Loopback30 UP/UP
+2026-11-30 22:03:23 | INFO | 
+Conectando con RTR-SUC-YUNGAY (192.168.1.4)...
+2026-11-30 22:03:23 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:03:23 | INFO | Authentication (password) successful!
+2026-11-30 22:03:25 | INFO | OK: RTR-SUC-YUNGAY - FastEthernet0/1 UP/UP
+2026-11-30 22:03:25 | INFO | OK: RTR-SUC-YUNGAY - Loopback10 UP/UP
+2026-11-30 22:03:25 | INFO | OK: RTR-SUC-YUNGAY - Loopback20 UP/UP
+2026-11-30 22:03:25 | INFO | OK: RTR-SUC-YUNGAY - Loopback30 UP/UP
+2026-11-30 22:03:25 | INFO | 
+Conectando con RTR-SUC-CHIMBOTE (192.168.1.5)...
+2026-11-30 22:03:25 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:03:26 | INFO | Authentication (password) successful!
+2026-11-30 22:03:28 | INFO | OK: RTR-SUC-CHIMBOTE - FastEthernet0/1 UP/UP
+2026-11-30 22:03:28 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback10 UP/UP
+2026-11-30 22:03:28 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback20 UP/UP
+2026-11-30 22:03:28 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback30 UP/UP
+2026-11-30 22:03:28 | INFO | 
+Comprobando vecinos OSPF del router central...
+2026-11-30 22:03:28 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:03:28 | INFO | Authentication (password) successful!
+2026-11-30 22:03:30 | INFO | Vecinos OSPF activos detectados: 4/4
+2026-11-30 22:03:30 | INFO | OK: Los cuatro vecinos OSPF estan activos
+2026-11-30 22:03:30 | INFO | 
+Finalizado el ciclo 2
+2026-11-30 22:03:30 | INFO | Esperando 15 segundos para la siguiente ronda...
+2026-11-30 22:03:45 | INFO | 
+========== CICLO 3 DE 3 ==========
+2026-11-30 22:03:45 | INFO | 
+Conectando con RTR-CORE-HUARAZ (192.168.1.1)...
+2026-11-30 22:03:45 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:03:46 | INFO | Authentication (password) successful!
+2026-11-30 22:03:48 | INFO | OK: RTR-CORE-HUARAZ - FastEthernet0/1 UP/UP
+2026-11-30 22:03:48 | INFO | OK: RTR-CORE-HUARAZ - Loopback10 UP/UP
+2026-11-30 22:03:48 | INFO | OK: RTR-CORE-HUARAZ - Loopback20 UP/UP
+2026-11-30 22:03:48 | INFO | OK: RTR-CORE-HUARAZ - Loopback30 UP/UP
+2026-11-30 22:03:48 | INFO | 
+Conectando con RTR-SUC-CARAZ (192.168.1.2)...
+2026-11-30 22:03:48 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:03:48 | INFO | Authentication (password) successful!
+2026-11-30 22:03:50 | INFO | OK: RTR-SUC-CARAZ - FastEthernet0/1 UP/UP
+2026-11-30 22:03:50 | INFO | OK: RTR-SUC-CARAZ - Loopback10 UP/UP
+2026-11-30 22:03:50 | INFO | OK: RTR-SUC-CARAZ - Loopback20 UP/UP
+2026-11-30 22:03:50 | INFO | OK: RTR-SUC-CARAZ - Loopback30 UP/UP
+2026-11-30 22:03:50 | INFO | 
+Conectando con RTR-SUC-CARHUAZ (192.168.1.3)...
+2026-11-30 22:03:50 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:03:51 | INFO | Authentication (password) successful!
+2026-11-30 22:03:53 | INFO | OK: RTR-SUC-CARHUAZ - FastEthernet0/1 UP/UP
+2026-11-30 22:03:53 | INFO | OK: RTR-SUC-CARHUAZ - Loopback10 UP/UP
+2026-11-30 22:03:53 | INFO | OK: RTR-SUC-CARHUAZ - Loopback20 UP/UP
+2026-11-30 22:03:53 | INFO | OK: RTR-SUC-CARHUAZ - Loopback30 UP/UP
+2026-11-30 22:03:53 | INFO | 
+Conectando con RTR-SUC-YUNGAY (192.168.1.4)...
+2026-11-30 22:03:53 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:03:53 | INFO | Authentication (password) successful!
+2026-11-30 22:03:55 | INFO | OK: RTR-SUC-YUNGAY - FastEthernet0/1 UP/UP
+2026-11-30 22:03:55 | INFO | OK: RTR-SUC-YUNGAY - Loopback10 UP/UP
+2026-11-30 22:03:55 | INFO | OK: RTR-SUC-YUNGAY - Loopback20 UP/UP
+2026-11-30 22:03:55 | INFO | OK: RTR-SUC-YUNGAY - Loopback30 UP/UP
+2026-11-30 22:03:55 | INFO | 
+Conectando con RTR-SUC-CHIMBOTE (192.168.1.5)...
+2026-11-30 22:03:55 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:03:56 | INFO | Authentication (password) successful!
+2026-11-30 22:03:57 | INFO | OK: RTR-SUC-CHIMBOTE - FastEthernet0/1 UP/UP
+2026-11-30 22:03:57 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback10 UP/UP
+2026-11-30 22:03:57 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback20 UP/UP
+2026-11-30 22:03:57 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback30 UP/UP
+2026-11-30 22:03:58 | INFO | 
+Comprobando vecinos OSPF del router central...
+2026-11-30 22:03:58 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:03:58 | INFO | Authentication (password) successful!
+2026-11-30 22:04:00 | INFO | Vecinos OSPF activos detectados: 4/4
+2026-11-30 22:04:00 | INFO | OK: Los cuatro vecinos OSPF estan activos
+2026-11-30 22:04:00 | INFO | 
+Finalizado el ciclo 3
+2026-11-30 22:04:00 | INFO | 
+==============================================
+2026-11-30 22:04:00 | INFO |  MONITOREO FINALIZADO
+2026-11-30 22:04:00 | INFO | Bitacora: /gns3volumes/workspace/logs/auditoria_noc.log
+2026-11-30 22:04:00 | INFO | ==============================================
+2026-11-30 22:05:19 | INFO | ==============================================
+2026-11-30 22:05:19 | INFO |  RED-ANDINA TELECOM - SISTEMA VIGILANTE NOC
+2026-11-30 22:05:19 | INFO | ==============================================
+2026-11-30 22:05:19 | INFO | 
+========== CICLO 1 DE 1 ==========
+2026-11-30 22:05:19 | INFO | 
+Conectando con RTR-CORE-HUARAZ (192.168.1.1)...
+2026-11-30 22:05:19 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:05:19 | INFO | Authentication (password) successful!
+2026-11-30 22:05:21 | INFO | OK: RTR-CORE-HUARAZ - FastEthernet0/1 UP/UP
+2026-11-30 22:05:21 | INFO | OK: RTR-CORE-HUARAZ - Loopback10 UP/UP
+2026-11-30 22:05:21 | INFO | OK: RTR-CORE-HUARAZ - Loopback20 UP/UP
+2026-11-30 22:05:21 | INFO | OK: RTR-CORE-HUARAZ - Loopback30 UP/UP
+2026-11-30 22:05:21 | INFO | 
+Conectando con RTR-SUC-CARAZ (192.168.1.2)...
+2026-11-30 22:05:21 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:05:22 | INFO | Authentication (password) successful!
+2026-11-30 22:05:24 | INFO | OK: RTR-SUC-CARAZ - FastEthernet0/1 UP/UP
+2026-11-30 22:05:24 | INFO | OK: RTR-SUC-CARAZ - Loopback10 UP/UP
+2026-11-30 22:05:24 | INFO | OK: RTR-SUC-CARAZ - Loopback20 UP/UP
+2026-11-30 22:05:24 | INFO | OK: RTR-SUC-CARAZ - Loopback30 UP/UP
+2026-11-30 22:05:24 | INFO | 
+Conectando con RTR-SUC-CARHUAZ (192.168.1.99)...
+2026-11-30 22:05:27 | ERROR | ROUTER INALCANZABLE: RTR-SUC-CARHUAZ (192.168.1.99): TCP connection to device failed.
+
+Common causes of this problem are:
+1. Incorrect hostname or IP address.
+2. Wrong TCP port.
+3. Intermediate firewall blocking access.
+
+Device settings: cisco_ios 192.168.1.99:22
+
+
+2026-11-30 22:05:27 | INFO | 
+Conectando con RTR-SUC-YUNGAY (192.168.1.4)...
+2026-11-30 22:05:27 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:05:27 | INFO | Authentication (password) successful!
+2026-11-30 22:05:29 | INFO | OK: RTR-SUC-YUNGAY - FastEthernet0/1 UP/UP
+2026-11-30 22:05:29 | INFO | OK: RTR-SUC-YUNGAY - Loopback10 UP/UP
+2026-11-30 22:05:29 | INFO | OK: RTR-SUC-YUNGAY - Loopback20 UP/UP
+2026-11-30 22:05:29 | INFO | OK: RTR-SUC-YUNGAY - Loopback30 UP/UP
+2026-11-30 22:05:29 | INFO | 
+Conectando con RTR-SUC-CHIMBOTE (192.168.1.5)...
+2026-11-30 22:05:29 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:05:30 | INFO | Authentication (password) successful!
+2026-11-30 22:05:32 | INFO | OK: RTR-SUC-CHIMBOTE - FastEthernet0/1 UP/UP
+2026-11-30 22:05:32 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback10 UP/UP
+2026-11-30 22:05:32 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback20 UP/UP
+2026-11-30 22:05:32 | INFO | OK: RTR-SUC-CHIMBOTE - Loopback30 UP/UP
+2026-11-30 22:05:32 | INFO | 
+Comprobando vecinos OSPF del router central...
+2026-11-30 22:05:32 | INFO | Connected (version 2.0, client Cisco-1.25)
+2026-11-30 22:05:32 | INFO | Authentication (password) successful!
+2026-11-30 22:05:34 | INFO | Vecinos OSPF activos detectados: 4/4
+2026-11-30 22:05:34 | INFO | OK: Los cuatro vecinos OSPF estan activos
+2026-11-30 22:05:34 | INFO | 
+Finalizado el ciclo 1
+2026-11-30 22:05:34 | INFO | 
+==============================================
+2026-11-30 22:05:34 | INFO |  MONITOREO FINALIZADO
+2026-11-30 22:05:34 | INFO | Bitacora: /gns3volumes/workspace/logs/auditoria_noc.log
+2026-11-30 22:05:34 | INFO | ==============================================
